@@ -1,6 +1,4 @@
-Hi Brian,
 
-I've tried to edit your workflow - hope it's helpful!
  
 1. One or a group of user(s) is created (as part of /Users), and given access to the web frontend. Database user creation/registration is not possible yet using Catanie. Users are linked to catamel through AD/LDAP
 2. Their proposal is uploaded as part of /Proposals by proposalIngestor
